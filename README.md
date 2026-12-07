@@ -85,7 +85,7 @@ B.Tech IT Student | Aspiring Software Developer | AI Enthusiast
 ## 💼 Internship Experience
 
 - **IBM–AKTU AI Internship**
-  - Status: [Add Selected / Ongoing / Completed]
+  - Status: [24June - 27August2026
   - Domain: Artificial Intelligence
 
 ---
