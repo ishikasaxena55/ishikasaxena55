@@ -9,9 +9,7 @@ B.Tech IT Student | Aspiring Software Developer | AI Enthusiast
   Passionate about building real-world applications, exploring Artificial Intelligence and solving problems through technology.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ishikasaxena55&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
-</p>
+
 
 ---
 
