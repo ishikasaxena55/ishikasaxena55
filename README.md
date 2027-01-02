@@ -1,13 +1,23 @@
 <h1 align="center">Hi 👋, I'm Ishika Saxena</h1>
 
 <h3 align="center">
-B.Tech IT Student | Aspiring Software Engineer | AI & ML Enthusiast
+B.Tech IT '28 | Aspiring Software Engineer | AI & ML Enthusiast
 </h3>
 
 <p align="center">
-  <a href="https://github.com/ishikasaxena55">
-    <img src="https://komarev.com/ghpvc/?username=ishikasaxena55&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://portfolio-website-zeta-ten-43.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Website-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
+  <a href="https://www.linkedin.com/in/ishika-saxena-353309402/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:saxenaishika55@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ishikasaxena55&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -18,11 +28,11 @@ B.Tech IT Student | Aspiring Software Engineer | AI & ML Enthusiast
 - 🏫 SRMS College of Engineering & Technology, Bareilly
 - 💼 Data Science & Analytics Intern at LogicVeda
 - 🤖 Former AI Intern at IBM SkillsBuild
-- 🚀 Passionate about Artificial Intelligence and Software Development
-- 💻 Building AI-powered and full-stack applications
+- 🚀 Building AI-powered and full-stack applications
 - 🌱 Currently learning DSA, Machine Learning and Generative AI
-- 🏆 Hackathon enthusiast and national-level participant
+- 🏆 Hackathon finalist and 3rd prize winner
 - 🎯 Career goal: Software Engineer / AI-ML Engineer
+- 📍 Bareilly, Uttar Pradesh, India
 
 ---
 
@@ -32,6 +42,7 @@ B.Tech IT Student | Aspiring Software Engineer | AI & ML Enthusiast
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Web Development
@@ -66,14 +77,17 @@ B.Tech IT Student | Aspiring Software Engineer | AI & ML Enthusiast
 ## 💼 Internship Experience
 
 ### 🔹 Data Science & Analytics Intern — LogicVeda
+
 **December 2026 – Present**
 
 - Working on HarvestIQ, an agricultural market analytics project.
-- Data cleaning, validation and transformation.
+- Performing data cleaning, validation and transformation.
 - Working with Python, Pandas, DuckDB and Streamlit.
-- Developing interactive data analytics dashboards.
+- Developing interactive analytics dashboards.
+- Supporting agricultural market profitability analysis.
 
 ### 🔹 AI Intern — IBM SkillsBuild
+
 **June 2026 – September 2026**
 
 - Completed AI-focused internship training.
@@ -84,44 +98,11 @@ B.Tech IT Student | Aspiring Software Engineer | AI & ML Enthusiast
 
 ## 🚀 Featured Projects
 
-### 🛡️ 1. ScamShield AI
-AI-powered scam detection and digital safety application.
+### 1. 📋 BriefReady AI
 
-**Tech Stack:** React.js, Vite, JavaScript, Groq AI
+AI-powered project requirements analysis and scope management platform.
 
-[💻 GitHub](https://github.com/ishikasaxena55/scamshield-ai) | [🌐 Live Demo](https://scamshield-ai.vercel.app/)
-
----
-
-### 🎓 2. LearnWise AI
-AI-powered personalized learning and education platform.
-
-**Features:**
-- AI Tutor
-- Resume Analyzer
-- Interactive Quizzes
-- Learning Analytics
-- Student Dashboard
-
-**Tech Stack:** Python, Streamlit, Groq AI, SQLite
-
-[💻 GitHub](https://github.com/ishikasaxena55/LearnWise-AI) | [🌐 Live Demo](https://learnwise-ai-ishika.streamlit.app/)
-
----
-
-### 🔍 3. Fake Login Page Detector
-A cybersecurity-focused application for identifying suspicious login pages.
-
-**Tech Stack:** HTML, CSS, JavaScript
-
-[💻 GitHub](https://github.com/ishikasaxena55/Fake-Login-Page-Detector) | [🌐 Live Demo](https://ishikasaxena55.github.io/Fake-Login-Page-Detector/)
-
----
-
-### 📋 4. BriefReady AI
-AI-powered project requirement analyzer and scope management platform.
-
-**Features:**
+**Key Features:**
 - AI Requirement Analysis
 - Conflict Detection
 - Scope Comparison
@@ -134,12 +115,67 @@ AI-powered project requirement analyzer and scope management platform.
 
 ---
 
-### 🌾 5. HarvestIQ
-Agricultural market data analytics and decision-support platform.
+### 2. 🎓 LearnWise AI
+
+AI-powered personalized learning and education platform.
+
+**Key Features:**
+- AI Tutor
+- Resume Analyzer
+- Interactive Quizzes
+- Learning Analytics
+- Student Dashboard
+
+**Tech Stack:** Python, Streamlit, Groq AI, SQLite
+
+[💻 GitHub](https://github.com/ishikasaxena55/LearnWise-AI) | [🌐 Live Demo](https://learnwise-ai-ishika.streamlit.app/)
+
+---
+
+### 3. 🌾 HarvestIQ
+
+Agricultural market analytics and decision-support platform.
+
+**Key Features:**
+- Data Cleaning and Validation
+- Market Price Analysis
+- Storage Cost Analysis
+- Profitability Analysis
+- Interactive Dashboards
 
 **Tech Stack:** Python, Pandas, DuckDB, Streamlit
 
 [💻 GitHub](https://github.com/ishikasaxena55/HarvestIQ)
+
+---
+
+### 4. 🛡️ ScamShield AI
+
+AI-powered scam detection and digital safety application.
+
+**Tech Stack:** React.js, Vite, JavaScript, Groq AI
+
+[💻 GitHub](https://github.com/ishikasaxena55/scamshield-ai) | [🌐 Live Demo](https://scamshield-ai.vercel.app/)
+
+---
+
+### 5. 🔍 Fake Login Page Detector
+
+Cybersecurity application for identifying suspicious login pages and phishing indicators.
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+[💻 GitHub](https://github.com/ishikasaxena55/Fake-Login-Page-Detector) | [🌐 Live Demo](https://ishikasaxena55.github.io/Fake-Login-Page-Detector/)
+
+---
+
+### 6. 🌐 Personal Portfolio
+
+Responsive personal portfolio showcasing projects, technical skills, internships and achievements.
+
+**Tech Stack:** React.js, TypeScript, Vite, CSS, Vercel
+
+[💻 GitHub](https://github.com/ishikasaxena55/portfolio-website) | [🌐 Live Portfolio](https://portfolio-website-zeta-ten-43.vercel.app/)
 
 ---
 
@@ -193,17 +229,27 @@ Agricultural market data analytics and decision-support platform.
 ## 🌱 Currently Working On
 
 - Data Structures and Algorithms
-- Machine Learning
-- Generative AI
+- Machine Learning & Generative AI
 - Full-Stack Development
 - Data Science and Analytics
-- Real-world AI Applications
+
+---
+
+## 🎯 Career Interests
+
+- Software Engineer
+- AI/ML Engineer
+- Full-Stack Developer
+- Data Science & Analytics
 
 ---
 
 ## 📫 Connect With Me
 
 <p align="left">
+  <a href="https://portfolio-website-zeta-ten-43.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/ishika-saxena-353309402/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -215,7 +261,7 @@ Agricultural market data analytics and decision-support platform.
   </a>
 </p>
 
-📧 Email: saxenaishika55@gmail.com
+📧 **Email:** saxenaishika55@gmail.com
 
 ---
 
